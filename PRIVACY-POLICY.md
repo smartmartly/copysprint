@@ -37,3 +37,4 @@ If this policy changes, the new version will be published here and the "Last upd
 ## Contact
 
 Smart Martly — via the Chrome Web Store listing for CopySprint.
+
